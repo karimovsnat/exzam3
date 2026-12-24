@@ -73,7 +73,7 @@ button {
     margin-left: 25px;
 }
 
-.book {
+.surat {
     width: 400px;
 }
 
@@ -85,4 +85,56 @@ button {
 
 .info p {
     font-size: 13px;
+}
+.box5 {
+    background: white;
+    padding: 60px 30px;
+}
+
+.box5 h1 {
+    text-align: center;
+    color: #1b3764;
+    font-size: 32px;
+    margin-bottom: 60px;
+}
+
+.box6 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.box7 {
+    display: flex;
+    gap: 20px;
+    width: 440px;
+}
+
+.box7 img {
+    width: 210px;
+    height: 280px;
+}
+
+.box7 h2 {
+    color: #1b3764;
+    font-size: 23px;
+}
+
+.box7 p {
+    color: gray;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.box7 h3 {
+    color: #1b3764;
+    margin-top: 15px;
+}
+
+.box7 button {
+    background: white;
+    color: #1b3764;
+    border: 2px solid #ffca42;
+    padding: 15px 35px;
+    margin-top: 30px;
 }
