@@ -287,3 +287,38 @@ button {
 .box13{
     background-color: #F5F8FC;
 }
+.box14 {
+    position: relative;
+    background: #1b3764;
+    color: white;
+    padding: 70px 50px;
+}
+
+.box14 h3 {
+    font-size: 36px;
+    width: 37px;
+    white-space: nowrap;
+    border-bottom: 3px solid #ffc843;
+    color: #FFFFFF;
+    font-family: 'EB Garamond', serif;
+     font-weight: normal;
+}
+
+.box14 p {
+    width: 400px;
+    margin: 25px 0;
+    color: #ABBEDF;
+}
+
+.box14 button {
+    background: none;
+    color: white;
+    border: 1px solid #ffc843;
+}
+
+.box14 img {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    width: 400px;
+}
