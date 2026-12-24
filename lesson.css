@@ -1,8 +1,6 @@
-*{
-    font-family: Arial, Helvetica, sans-serif;
-}
 
 * {
+    font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
 }
@@ -137,4 +135,101 @@ button {
     border: 2px solid #ffca42;
     padding: 15px 35px;
     margin-top: 30px;
+}
+
+.text1 {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    column-gap: 100px;
+    height: 520px;
+    margin-top: 0px;
+    background: #f5f8fd;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.box8 {
+    width: 430px;
+    height: 500px;
+}
+
+.box8 img {
+    display: block;
+    width: 406px;
+    height: 476px;
+    margin: 22px 0 0 22px;
+}
+
+.box8 img + img {
+    width: 391px;
+    height: 461px;
+    margin: -498px 0 0 0;
+}
+
+.box9 {
+    width: 430px;
+    column-count: 3;
+    column-rule: 1px solid #ffc843;
+}
+
+.box9 h3 {
+    column-span: all;
+    width: 37px;
+    white-space: nowrap;
+    margin: 0;
+    padding-bottom: 15px;
+    font-size: 32px;
+    color: #1b3764;
+    border-bottom: 2px solid #ffc843;
+}
+
+.box9 p {
+    column-span: all;
+    margin: 20px 0 30px;
+    font-size: 14px;
+    line-height: 25px;
+    color: #999999;
+}
+
+.box9 p + h3 {
+    column-span: none;
+    width: auto;
+    padding: 0;
+    font-size: 40px;
+    border: none;
+}
+
+.box9 p + h3 + p {
+    column-span: none;
+    margin: 0;
+}
+
+.box10 {
+    width: 330px;
+    height: 96px;
+    margin-top: 30px;
+    padding: 12px 15px;
+    background: #1b3764;
+}
+
+.box10 img {
+    float: left;
+    width: 84px;
+    margin-right: 30px;
+    padding: 6px;
+    background: white;
+}
+
+.box10 h4 {
+    margin: 0;
+    padding-top: 12px;
+    color: #ffc843;
+}
+
+.box10 p {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: white;
 }
