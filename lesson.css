@@ -564,3 +564,30 @@ button {
 .box29 {
     display: none;
 }
+.box31 {
+    background: #ffc843;
+    color: #1b3764;
+    text-align: center;
+    padding: 60px;
+}
+
+.box31 h3 {
+    font-size: 30px;
+}
+
+.box31 p {
+    margin: 20px 30px;
+}
+
+.box32 input {
+    width: 400px;
+    padding: 15px;
+    border: none;
+}
+
+.box32 button {
+    padding: 15px 60px;
+    background: #1b3764;
+    color: white;
+    border: none;
+}
